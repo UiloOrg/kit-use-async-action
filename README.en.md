@@ -1,5 +1,7 @@
 # @uilo/kit-use-async-action
 
+[简体中文](https://github.com/UiloOrg/kit-use-async-action/blob/main/README.md) | English
+
 Wraps an async click / submit action with concurrency deduplication and a `loading` state. It does not embed global toast or loading singletons.
 
 ## Install

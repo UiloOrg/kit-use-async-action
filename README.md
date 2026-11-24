@@ -1,5 +1,7 @@
 # @uilo/kit-use-async-action
 
+简体中文 | [English](https://github.com/UiloOrg/kit-use-async-action/blob/main/README.en.md)
+
 包装一次异步点击 / 提交动作，提供并发去重与 `loading` 状态；不内置全局 toast 或 loading 单例。
 
 ## 安装
