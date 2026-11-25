@@ -1,16 +1,16 @@
 # @uilo/kit-use-async-action
 
-简体中文 | [English](https://github.com/UiloOrg/kit-use-async-action/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-use-async-action/blob/main/README.zh-CN.md)
 
-包装一次异步点击 / 提交动作，提供并发去重与 `loading` 状态；不内置全局 toast 或 loading 单例。
+Wraps an async click / submit action with concurrency deduplication and a `loading` state. It does not embed global toast or loading singletons.
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-use-async-action
 ```
 
-## 使用
+## Usage
 
 ```ts
 import { useAsyncAction } from '@uilo/kit-use-async-action';
@@ -22,6 +22,6 @@ const { loading, run } = useAsyncAction(saveProfile, {
 await run();
 ```
 
-- `block` 默认 `true`：执行中重复调用直接返回 `undefined`。
-- 不传 `onError` 时异常向上抛出，由调用方处理。
-- 需要块级加载时由调用方接 `ULoadingBlock`，本包不持有全局 UI。
+- `block` defaults to `true`: repeated calls while running resolve to `undefined`.
+- Without `onError`, errors are rethrown to the caller.
+- For block-level loading, connect `ULoadingBlock` in the caller; this package holds no global UI.
