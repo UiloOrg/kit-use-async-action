@@ -4,6 +4,8 @@
 
 包装一次异步点击 / 提交动作，提供并发去重与 `loading` 状态；不内置全局 toast 或 loading 单例。
 
+- 文档：[uilo.dev/zh-CN/components/kit-use-async-action](https://uilo.dev/zh-CN/components/kit-use-async-action)
+
 ## 安装
 
 ```bash

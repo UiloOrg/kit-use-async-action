@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-use-async-action/blob/ma
 
 Wraps an async click / submit action with concurrency deduplication and a `loading` state. It does not embed global toast or loading singletons.
 
+- Documentation: [uilo.dev/components/kit-use-async-action](https://uilo.dev/components/kit-use-async-action)
+
 ## Install
 
 ```bash
