@@ -1,9 +1,14 @@
-# @uilo/kit-use-async-action
+# 异步动作 @uilo/kit-use-async-action
 
 [English](https://github.com/UiloOrg/kit-use-async-action/blob/main/README.md) | 简体中文
 
+> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
+
 包装一次异步点击 / 提交动作，提供并发去重与 `loading` 状态；不内置全局 toast 或 loading 单例。
 
+- 分类：组合式函数
+- 起始版本：0.1.1
+- 仓库：[UiloOrg/kit-use-async-action](https://github.com/UiloOrg/kit-use-async-action)
 - 文档：[uilo.dev/zh-CN/components/kit-use-async-action](https://uilo.dev/zh-CN/components/kit-use-async-action)
 
 ## 安装
@@ -27,3 +32,42 @@ await run();
 - `block` 默认 `true`：执行中重复调用直接返回 `undefined`。
 - 不传 `onError` 时异常向上抛出，由调用方处理。
 - 需要块级加载时由调用方接 `ULoadingBlock`，本包不持有全局 UI。
+
+## API
+
+### 函数
+
+#### `useAsyncAction`
+
+```ts
+useAsyncAction<Args extends unknown[] = [], Result = unknown>(action: (...args: Args) => Promise<Result>, options?: AsyncActionOptions): UseAsyncActionReturn<Args, Result>
+```
+
+包装一次异步点击/提交动作，提供并发去重与 loading 状态。
+
+| 参数       | 类型                                 | 默认值 | 说明                 |
+| ---------- | ------------------------------------ | ------ | -------------------- |
+| `action`   | `(...args: Args) => Promise<Result>` | —      | 异步动作。           |
+| `options?` | `AsyncActionOptions`                 | `{}`   | 并发与错误处理选项。 |
+
+**返回值**：`UseAsyncActionReturn<Args, Result>`
+
+### 类型定义
+
+#### `AsyncActionOptions`
+
+异步动作选项。
+
+| 字段       | 类型                       | 默认值 | 说明                               |
+| ---------- | -------------------------- | ------ | ---------------------------------- |
+| `block?`   | `boolean`                  | `true` | 是否阻止并发重复调用。             |
+| `onError?` | `(error: unknown) => void` | `—`    | 错误处理；提供后异常不再向上抛出。 |
+
+#### `UseAsyncActionReturn`
+
+异步动作返回。
+
+| 字段      | 类型                                              | 默认值 | 说明                                                     |
+| --------- | ------------------------------------------------- | ------ | -------------------------------------------------------- |
+| `loading` | `Ref<boolean>`                                    | `—`    | 是否执行中。                                             |
+| `run`     | `(...args: Args) => Promise<Result \| undefined>` | `—`    | 执行动作；`block` 开启且正在执行时直接返回 `undefined`。 |
