@@ -21,6 +21,7 @@ pnpm add @uilo/kit-use-async-action
 
 ```vue
 <script setup lang="ts">
+import { UButton } from '@uilo/kit-button';
 import { ref } from 'vue';
 
 import { useAsyncAction } from '@uilo/kit-use-async-action';
@@ -39,9 +40,9 @@ const submit = () => run();
   <div class="async-demo">
     <section class="demo-item">
       <h3 class="demo-item__title">Deduplicate in-flight calls</h3>
-      <button type="button" class="async-demo__button" :disabled="loading" @click="submit">
+      <UButton :loading="loading" @click="submit">
         {{ loading ? 'Submitting…' : 'Submit' }}
-      </button>
+      </UButton>
       <p class="async-demo__hint">
         Submitted {{ submitted }} time(s); repeated clicks while running are ignored.
       </p>
@@ -67,21 +68,6 @@ const submit = () => run();
   color: var(--uilo-color-text-secondary);
   font-size: var(--uilo-font-size-13);
   font-weight: var(--uilo-font-weight-medium);
-}
-
-.async-demo__button {
-  padding: var(--uilo-space-2) var(--uilo-space-4);
-  border: 1px solid transparent;
-  border-radius: var(--uilo-radius-md);
-  background: var(--uilo-color-brand-600);
-  color: var(--uilo-color-text-inverse);
-  font-size: var(--uilo-font-size-13);
-  cursor: pointer;
-}
-
-.async-demo__button:disabled {
-  cursor: progress;
-  opacity: 0.6;
 }
 
 .async-demo__hint {
