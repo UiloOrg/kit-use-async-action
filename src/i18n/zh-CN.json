@@ -1,0 +1,5 @@
+{
+  "meta.title": "异步动作",
+  "meta.description": "包装一次异步点击 / 提交动作，提供并发去重与 `loading` 状态；不内置全局 toast 或 loading 单例。",
+  "examples.BasicDemo": "基础用法"
+}

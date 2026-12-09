@@ -1,0 +1,5 @@
+{
+  "meta.title": "Async action",
+  "meta.description": "Wraps an async click / submit action with concurrency deduplication and a `loading` state. It does not embed global toast or loading singletons.",
+  "examples.BasicDemo": "Basic usage"
+}
