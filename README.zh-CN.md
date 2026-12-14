@@ -14,9 +14,9 @@
 包装一次异步点击 / 提交动作，提供并发去重与 `loading` 状态；不内置全局 toast 或 loading 单例。
 
 - 分类：组合式函数
-- 起始版本：0.1.1
+- 起始版本：0.1.3
 - 仓库：[UiloOrg/kit-use-async-action](https://github.com/UiloOrg/kit-use-async-action)
-- 文档：[uilo.dev/zh-CN/components/kit-use-async-action](https://uilo.dev/zh-CN/components/kit-use-async-action)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/kit-use-async-action](https://uiloorg.github.io/kit/zh-CN/components/kit-use-async-action)
 
 ## 安装
 

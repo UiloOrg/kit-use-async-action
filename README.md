@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-use-async-action/blob/ma
 
 Wraps an async click / submit action with concurrency deduplication and a `loading` state. It does not embed global toast or loading singletons.
 
-- Category：Composables
-- Since：0.1.1
-- Repository：[UiloOrg/kit-use-async-action](https://github.com/UiloOrg/kit-use-async-action)
-- Documentation：[uilo.dev/components/kit-use-async-action](https://uilo.dev/components/kit-use-async-action)
+- Category: Hooks
+- Since: 0.1.3
+- Repository: [UiloOrg/kit-use-async-action](https://github.com/UiloOrg/kit-use-async-action)
+- Documentation: [uiloorg.github.io/kit/components/kit-use-async-action](https://uiloorg.github.io/kit/components/kit-use-async-action)
 
 ## Install
 
