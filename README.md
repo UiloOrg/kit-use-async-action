@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-use-async-action/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Wraps an async click / submit action with concurrency deduplication and a `loading` state. It does not embed global toast or loading singletons.
 
 - Category: Hooks
