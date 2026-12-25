@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-use-async-action",
   "version": "1.0.0",
-  "description": "Uilo 异步动作 hook",
+  "description": "Uilo async action hook",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
